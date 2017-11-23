@@ -34,9 +34,9 @@ parentWindow.request("qoraApiCall", {
 - [registerUrl](#registerUrl)
 #### Qora functions:
 - [hello](#hello)
-- [qoraApiCall](#qoraApiCall)
-- [getQoraAddresses](#getQoraAddresses)
-- [sendMoney](#sendMoney)
+- [qoraApiCall](#qoraapicall)
+- [getQoraAddresses](#getqoraaddresses)
+- [sendMoney](#sendmoney)
 
 #### registerUrl
 Registers a url to point to a plugin directory, for routing, and can create a link in the sidebar
