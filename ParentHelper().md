@@ -30,8 +30,12 @@ parentWindow.request("qoraApiCall", {
 	console.log(response);
 });
 ```
-### The built in functions available are:
+#### The built in functions available are:
 - registerUrl
+#### Qora functions:
+- hello
+- qoraApiCall
+- getQoraAddresses
 
 #### registerUrl
 Registers a url to point to a plugin directory, for routing, and can create a link in the sidebar
@@ -61,4 +65,16 @@ options: {
 		txOnPage: 20
 	}
 }
+```
+#### getQoraAddresses
+Returns an array of the user's addresses
+**Index:** Important: Keep them in order for the user - it can be hard to distinguish between addresses, much easier to distinguish between the top address vs. the second top address
+**Color:** Colour assigned to this address - always the same - make use of it
+```
+[
+	{"address":"QiMUkBeBisp5MMdU4hzGWyN1qrCY8EqC9F","color":"#4caf50","index":0},
+	{"address":"QXL6XtQqc1V8kzgPjrVXfYCc6qzkvxevxG","color":"#3f51b5","index":1},
+	{"address":"QTbxdDMWYw8rUU7CwVRXHs69TzK1yZYSTM","color":"#e91e63","index":2}
+]
+
 ```
