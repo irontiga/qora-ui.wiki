@@ -9,6 +9,7 @@ const parentWindow = new ParentHelper();
 ```
 - **[ParentWindow.request(request, data, callback)](#parentwindowrequestrequest-options-callback)**
 - **ParentWindow.changeUrl(url)**
+- **ParentWindow.createStream()(identifier)**
 - **ParentWindow.openStream()(identifier, listener)**
 - **ParentWindow.syncStream()**
 
