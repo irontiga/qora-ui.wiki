@@ -7,7 +7,7 @@ Simple helper class to make it easy to interact with the parent window. This all
 ```javascript
 const parentWindow = new ParentHelper();
 ```
-- **ParentWindow.request(request, data, callback)**
+- **[ParentWindow.request(request, data, callback)](#parentwindowrequestrequest-options-callback)**
 - **ParentWindow.changeUrl(url)**
 - **ParentWindow.openStream()(identifier, listener)**
 - **ParentWindow.syncStream()**
@@ -31,11 +31,12 @@ parentWindow.request("qoraApiCall", {
 });
 ```
 #### The built in functions available are:
-- registerUrl
+- [registerUrl](#registerUrl)
 #### Qora functions:
-- hello
-- qoraApiCall
-- getQoraAddresses
+- [hello](#hello)
+- [qoraApiCall](#qoraApiCall)
+- [getQoraAddresses](#getQoraAddresses)
+- [sendMoney](#sendMoney)
 
 #### registerUrl
 Registers a url to point to a plugin directory, for routing, and can create a link in the sidebar
