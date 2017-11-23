@@ -27,7 +27,7 @@ parentWindow.request("qoraApiCall", {
 		txOnPage: 20
 	}
 }, response => {
-	resolve(response);
+	console.log(response);
 });
 ```
 ### The built in functions available are:
@@ -51,7 +51,14 @@ Prints hi in the console. Awesome
 
 #### qoraApiCall
 Makes an apicall to the qora node.
+
 ```javascript
 options: {
-	
+	method: "GET", // Can be GET or POST, depending on the request
+	type: "explorer", // Can be explorer or api, explorer will point to /index/blockexplorer.json and api to what is documented here http://api.qora.org
+	data: { // POST data or will be converted into a query string
+		addr: address.address,
+		txOnPage: 20
+	}
 }
+```
