@@ -34,9 +34,9 @@ parentWindow.request("qoraApiCall", {
 	console.log(response);
 });
 ```
-#### The built in functions available are:
+#### The built in requests available are:
 - [registerUrl](#registerurl)
-#### Qora functions:
+#### Qora requests:
 - [hello](#hello)
 - [qoraApiCall](#qoraapicall)
 - [getQoraAddresses](#getqoraaddresses)
