@@ -1,2 +1,2 @@
-#Docs
-- [parentHelper.js](parentssss)
+# Docs
+- [parentHelper.js](ParentHelper())
