@@ -7,13 +7,13 @@ Simple helper class to make it easy to interact with the parent window. This all
 ```javascript
 const parentWindow = new ParentHelper();
 ```
-- **[ParentWindow.request(request, data, callback)](#parentwindowrequestrequest-options-callback)**
+- **[ParentWindow.request(request, data[, callback])](#parentwindowrequestrequest-options-callback)**
 - **ParentWindow.changeUrl(url)**
 - **ParentWindow.createStream()(identifier)**
 - **ParentWindow.openStream()(identifier, listener)**
 - **ParentWindow.syncStream()**
 
-## ParentWindow.request(request, options, callback)
+## ParentWindow.request(request, options[, callback])
 Sends a simple request to the parent window.
 Request: See all the choices below
 Options: Options for the specified request
