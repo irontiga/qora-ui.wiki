@@ -31,7 +31,7 @@ parentWindow.request("qoraApiCall", {
 });
 ```
 #### The built in functions available are:
-- [registerUrl](#registerUrl)
+- [registerUrl](#registerurl)
 #### Qora functions:
 - [hello](#hello)
 - [qoraApiCall](#qoraapicall)
