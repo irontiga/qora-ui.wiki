@@ -33,3 +33,5 @@ Sometimes when loading the page it says parent helper not defined in main.js....
 Create streams (plugin to plugin "websockets")
 
 Write docsssss
+
+Assets page...not really implemented in the current UI
