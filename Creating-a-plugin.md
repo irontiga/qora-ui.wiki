@@ -13,7 +13,7 @@ wallet
 Here's an example of how to register a url:
 ```javascript
 // helpers.js is already loaded for you
-var parentWindow = new ParentHelper();
+const parentWindow = new ParentHelper();
 
 parentWindow.request("registerUrl", {
 		url: "wallet",
