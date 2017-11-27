@@ -35,3 +35,5 @@ Create streams (plugin to plugin "websockets")
 Write docsssss
 
 Assets page...not really implemented in the current UI
+
+Bind url hash to plugin frame
