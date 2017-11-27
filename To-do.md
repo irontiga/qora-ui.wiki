@@ -1,4 +1,3 @@
-## TO DO
 Promise / callback support for parentHelper() (helper.js) (mostly done)
 
 Confirm only allows one at a time
