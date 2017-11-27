@@ -1,0 +1,1 @@
+Uses base58Check...same as Bitcoin.
