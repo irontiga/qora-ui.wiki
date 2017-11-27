@@ -36,3 +36,5 @@ Write docsssss
 Assets page...not really implemented in the current UI
 
 Bind url hash to plugin frame
+
+Rewrite all of vbcs's code for passphrase wallet in a nice wee class
