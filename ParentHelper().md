@@ -1,4 +1,3 @@
-# ParentHelper (helpers.js)
 Simple helper class to make it easy to interact with the parent window. This allows things like sending money and making api calls (plugins can't access the passphrase or the node urls)
 
 ```html
