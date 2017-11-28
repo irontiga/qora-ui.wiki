@@ -39,4 +39,4 @@ Bind url hash to plugin frame
 
 Rewrite all of vbcs's code for passphrase wallet in a nice wee class
 
-Passphrase...should it be hashed a million times?
+Passphrase...should it be hashed a million times? Or is bcrypt possible? Or PBKDF2? Or Scrypt? Or passphrase + pin?
