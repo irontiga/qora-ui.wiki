@@ -41,3 +41,8 @@ Rewrite all of vbcs's code for passphrase wallet in a nice wee class
 
 ~~Passphrase...should it be hashed a million times? Or is bcrypt possible? Or PBKDF2? Or Scrypt? Or passphrase + pin?~~
 Okay, we're using sha256(passphrase + pin). Potentially use pbkdf2.
+
+Top menu => Dialog frames
+
+Only one address by default, but ability for more (probably with separate plugin to keep development easy)
+
