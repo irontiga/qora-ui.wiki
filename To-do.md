@@ -54,3 +54,5 @@ Add a login option to login with a seed (for existing qora swing wallet users). 
 Unconfirmed transactions in wallet plugin
 
 Add warnings about frame redirect, and *try* make them impossible.
+
+openModal message to open a modal plugin from any other plugin
