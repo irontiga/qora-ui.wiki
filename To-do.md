@@ -49,7 +49,7 @@ show-modal.html: Autosize the container to match the iframe contents
 
 Only one address by default, but ability for more (probably with separate plugin to keep development easy)
 
-Add a login option to login with a seed (for existing qora swing wallet users). Pin can still be used, but will not affect passphrase
+~~Add a login option to login with a seed (for existing qora swing wallet users). Pin can still be used, but will not affect passphrase~~
 
 Unconfirmed transactions in wallet plugin
 
