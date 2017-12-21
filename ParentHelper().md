@@ -8,7 +8,7 @@ const parentWindow = new ParentHelper();
 ```
 - **[ParentWindow.request(request, data[, callback])](#parentwindowrequestrequest-options-callback)**
 - **ParentWindow.changeUrl(url)**
-- **ParentWindow.createStream(identifier)**
+- **ParentWindow.createStream(identifier, options)**
 - **ParentWindow.openStream(identifier, listener)**
 - **ParentWindow.syncStream**
 
@@ -97,3 +97,12 @@ options: {
 	fee: 1 // 1
 }
 ```
+
+## ParentWindow.createStream(identifier, options)
+**Please note that streams are not secure. Anyone can send data to or listen to your stream.**
+Simply returns a Stream object with identifier. This allows you to then use this object to send data to all stream listeners.
+```javascript
+const myStream = ParentWindow.createStream("my-stream")
+```
+### myStream.send(data, callback)
+If no callback is specified it will return a promise. Sends data to all listeners connected to a stream
