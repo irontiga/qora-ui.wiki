@@ -8,9 +8,9 @@ const parentWindow = new ParentHelper();
 ```
 - **[ParentWindow.request(request, data[, callback])](#parentwindowrequestrequest-options-callback)**
 - **ParentWindow.changeUrl(url)**
-- **ParentWindow.createStream()(identifier)**
-- **ParentWindow.openStream()(identifier, listener)**
-- **ParentWindow.syncStream()**
+- **ParentWindow.createStream(identifier)**
+- **ParentWindow.openStream(identifier, listener)**
+- **ParentWindow.syncStream**
 
 ## ParentWindow.request(request, options[, callback])
 Sends a simple request to the parent window.
