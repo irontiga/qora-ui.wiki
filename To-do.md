@@ -26,8 +26,8 @@ qoraHelper....sendmoney/apicall, error handling...don't just reply with the erro
 
 ~~REWRITE EVERYTHING AS POLYMER 2WOOOO~~
 
-Sometimes when loading the page it says parent helper not defined in main.js....FIX IT
-(make it wait till parent helper is loaded or whatever)
+~~Sometimes when loading the page it says parent helper not defined in main.js....FIX IT
+(make it wait till parent helper is loaded or whatever)~~
 
 Create streams (plugin to plugin "websockets")
 
