@@ -59,4 +59,23 @@ openModal message to open a modal plugin from any other plugin
 
 helpers.js parentHelper.request => Add promise support
 
-Modify APIs to match [jsend](https://labs.omniti.com/labs/jsend)
+Modify APIs to match:
+```json
+{
+  "success": true,
+  "data": {
+    /* Duh */
+  }
+}
+
+{
+  "success": false,
+  "data": {
+    /* Duh 2 */
+  },
+  "error": {
+    "code": 123,
+    "message": "An error occurred!"
+  }
+}
+```
